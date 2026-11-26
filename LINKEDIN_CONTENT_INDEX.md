@@ -148,3 +148,56 @@ Create one entry per actual post. Fill in only after evidence is reviewed.
 - Do not claim a project, test, commit or LinkedIn post is complete until verified.
 - Keep all appropriate project names, notebooks and documentation branded **Unwrapping AI**.
 - Use **Nitin K. Sethi** as creator credit where appropriate.
+
+
+## I. Business-focused AI Agent project series — 20 projects
+
+Source roadmap: [20 AI Agent Projects That Solve Real Business Problems](https://amanxai.com/2026/09/25/20-ai-agent-projects-that-solve-real-business-problems/)
+
+The source frames these as practical agents that reason, use tools, interact with software, work with data and complete multi-step tasks.
+
+| # | Project | Status | Cross-reference / learning focus |
+|---:|---|---|---|
+| 01 | Build an AI Coding Agent with Python | Planned | Codebase interaction, file operations, controlled execution |
+| 02 | Connect Your First AI Agent to the Internet | Planned | Web search/API tools, grounded answers |
+| 03 | Computer-Use AI Agent with Python | Planned | UI interaction and guarded computer actions |
+| 04 | AI Agent Team to Automate Data Cleaning | Planned | Data profiling, cleaning plans, validation |
+| 05 | AI Agent with MCP and Python | In planning | Same core build as MCP-01; VS Code + OpenRouter selected |
+| 06 | Multi-Agent System Using MCP | Planned | Multi-agent orchestration and MCP communication |
+| 07 | Voice AI Agent From Scratch | Planned | Speech input/output and tool use |
+| 08 | End-to-End Agentic RAG System | Planned | Retrieval, planning, tools and grounded responses |
+| 09 | Self-Correcting Code Assistant | Planned | Code generation, execution feedback and repair |
+| 10 | AI SQL Assistant with LangChain | Planned | Natural-language-to-SQL and database safety |
+| 11 | AI Agent for End-to-End App Development | Planned | Planning, code generation, tests and app workflow |
+| 12 | Task Planning AI Agent | Planned | Decomposition, dependencies and task tracking |
+| 13 | Dockerize an AI Agent | Planned | Reproducible packaging and deployment |
+| 14 | AI Code Review Bot for GitHub | Planned | Pull request analysis and review comments |
+| 15 | Web UI for Your Local AI Agent | Planned | User interface for a locally running agent |
+| 16 | Agentic AI Pipeline to Automate EDA | Planned | Data profiling, exploratory analysis and report generation |
+| 17 | Multi-Tool AI Agent | Planned | Tool selection, execution loop and error handling |
+| 18 | AI Agent to Automate Your Research | Planned | Search, source collection, synthesis and citations |
+| 19 | Multi-Agent System using Gemini API | Planned | Agent roles and orchestration using Gemini |
+| 20 | AI Agent to Master a Game using Python | Planned | Environment interaction, strategy and feedback loops |
+
+**Deduplication and integration notes**
+
+- Project 05 is the same MCP + Python agent already listed as MCP-01; maintain one implementation and cross-reference both source lists.
+- Projects 06 and 19 are distinct multi-agent implementations because their protocols/provider approaches differ.
+- Projects 08, 09, 10, 11, 13 and 14 overlap with other programme lists. Extend and cross-reference the existing build rather than creating duplicate shallow demos.
+- Project 16 is particularly relevant to the user's data science and analytics portfolio; prioritize it after the foundational agent/tool projects.
+- Project 04 can be connected to real-world data quality and analytics workflows using synthetic/sample data.
+
+## J. Updated recommended LinkedIn publishing sequence
+
+1. Verify and document Zero to Transformer Steps 11 and 12.
+2. Document Q&A System — first RAG application.
+3. AI Gateway — multi-LLM infrastructure.
+4. MCP Python Agent — first protocol-enabled tool-using agent.
+5. Web-connected agent and multi-tool agent.
+6. AI SQL Assistant and Agentic EDA Pipeline — business/data applications.
+7. LLM evaluation and self-correcting code assistant — quality and reliability.
+8. Agentic RAG, data-cleaning agent team and multi-agent MCP.
+9. Voice agent, computer-use agent and research agent.
+10. Dockerized agent and end-to-end app development.
+
+This sequence is a recommendation across the combined programme, not a claim of completed work. The original 12-step ML roadmap remains the foundation and retains its order.
