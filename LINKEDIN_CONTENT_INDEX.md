@@ -149,7 +149,6 @@ Create one entry per actual post. Fill in only after evidence is reviewed.
 - Keep all appropriate project names, notebooks and documentation branded **Unwrapping AI**.
 - Use **Nitin K. Sethi** as creator credit where appropriate.
 
-
 ## I. Business-focused AI Agent project series — 20 projects
 
 Source roadmap: [20 AI Agent Projects That Solve Real Business Problems](https://amanxai.com/2026/09/25/20-ai-agent-projects-that-solve-real-business-problems/)
@@ -201,3 +200,19 @@ The source frames these as practical agents that reason, use tools, interact wit
 10. Dockerized agent and end-to-end app development.
 
 This sequence is a recommendation across the combined programme, not a claim of completed work. The original 12-step ML roadmap remains the foundation and retains its order.
+
+## K. End-to-End RAG portfolio projects — additional source and cross-references
+
+Source: [End-to-End RAG Projects for Your AI Portfolio](https://amanxai.com/2026/10/02/end-to-end-rag-projects-for-your-ai-portfolio/)
+
+The article recommends three projects and emphasizes complete retrieval pipelines rather than only connecting an LLM to a prompt.
+
+| # | Article project | Existing index mapping | Additional capability to include |
+|---:|---|---|---|
+| 01 | AI That Can Chat With Any Website | GenAI Project 03 — AI That Can Chat With Any Website | Robust website ingestion: remove navigation/repeated/irrelevant content; handle JavaScript-rendered sections where feasible; build a searchable knowledge base |
+| 02 | ChatGPT for Your Personal Documents | GenAI Projects 01 and 04 — Document Q&A / Personal Documents | Hybrid retrieval combining semantic vector search and keyword search; evaluate exact-term and semantic queries |
+| 03 | Multi-Modal RAG Pipeline | GenAI Project 10 — Multi-Modal RAG Pipeline; related to GenAI Project 05 — Multimodal AI App | Retrieve across text, images, charts and tables; test questions requiring both written and visual evidence |
+
+**Deduplication decision:** These three entries are source cross-references, not three additional unique projects or completed builds. Keep the existing canonical project IDs and extend their acceptance criteria with the article's requirements. The multimodal RAG project should explicitly demonstrate questions over a report containing paragraphs, financial tables and charts. Suggested technologies in the article include Python, LangChain or LlamaIndex, sentence-transformers, FAISS or Chroma/Qdrant, open-source embedding models and local LLM/VLM options such as Ollama. Treat these as source suggestions, not locked technology decisions.
+
+**Portfolio engineering checks to add during implementation:** source-aware citations, ingestion quality, retrieval relevance, hybrid-search comparisons, multimodal evidence handling, latency/cost tracking, privacy controls and evaluation against a small test-question set. These are implementation recommendations for our build plan, not claims made about a completed project.
